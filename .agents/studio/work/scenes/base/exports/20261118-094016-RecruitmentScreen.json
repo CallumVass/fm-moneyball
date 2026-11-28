@@ -1,0 +1,29 @@
+{
+  "screen": "RecruitmentScreen",
+  "exportedAt": "2026-11-18T09:40:16",
+  "itemCount": 2,
+  "rowCount": 2,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "portrait-shortname",
+      "Label": "Player",
+      "Hint": ""
+    },
+    {
+      "Id": "recommendation-grade-only",
+      "Label": "Rec.",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "D. Kelly-Evans",
+      "D"
+    ],
+    [
+      "J. Porter",
+      "D"
+    ]
+  ]
+}

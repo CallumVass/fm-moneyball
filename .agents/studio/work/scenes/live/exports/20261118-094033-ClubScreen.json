@@ -1,0 +1,231 @@
+{
+  "screen": "ClubScreen",
+  "exportedAt": "2026-11-18T09:40:33",
+  "itemCount": 18,
+  "rowCount": 18,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "portrait-name",
+      "Label": "Name",
+      "Hint": ""
+    },
+    {
+      "Id": "team",
+      "Label": "Team",
+      "Hint": ""
+    },
+    {
+      "Id": "clubjob",
+      "Label": "Club Job",
+      "Hint": ""
+    },
+    {
+      "Id": "age",
+      "Label": "Age",
+      "Hint": ""
+    },
+    {
+      "Id": "nation-small",
+      "Label": "Nationality",
+      "Hint": ""
+    },
+    {
+      "Id": "fpt",
+      "Label": "F/PT",
+      "Hint": ""
+    },
+    {
+      "Id": "context-contract-wage-no-border",
+      "Label": "Wage",
+      "Hint": ""
+    },
+    {
+      "Id": "context-contract-expiry-date-small",
+      "Label": "Expiring",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "Callum Vass",
+      "Senior Squad",
+      "Manager",
+      "38",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Paul Barry",
+      "Senior Squad",
+      "Coach",
+      "51",
+      "ENG",
+      "Part Time",
+      "\u00A3300 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Jimmy Hibbert",
+      "Senior Squad",
+      "Assistant Manager",
+      "46",
+      "ENG",
+      "Part Time",
+      "\u00A3500 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Sam Hawkins",
+      "Senior Squad",
+      "Coach",
+      "35",
+      "ENG",
+      "Part Time",
+      "\u00A3400 p/w",
+      "30/5/2027"
+    ],
+    [
+      "David Givens",
+      "Senior Squad",
+      "Head Performance Analyst",
+      "36",
+      "ENG",
+      "Part Time",
+      "\u00A3300 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Garreth Newton",
+      "Senior Squad",
+      "Goalkeeping Coach",
+      "34",
+      "ENG",
+      "Part Time",
+      "\u00A3300 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Rick Ashcroft",
+      "Senior Squad",
+      "Head of Youth Development",
+      "48",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Gary Lewis",
+      "Senior Squad",
+      "Head Physio",
+      "44",
+      "ENG",
+      "Part Time",
+      "\u00A3400 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Claire Benton",
+      "Senior Squad",
+      "Physio",
+      "26",
+      "ENG",
+      "Part Time",
+      "\u00A3300 p/w",
+      "30/5/2027"
+    ],
+    [
+      "Tom Bore",
+      "Senior Squad",
+      "Technical Director",
+      "30",
+      "ENG",
+      "Part Time",
+      "\u00A3470 p/w",
+      "30/6/2027"
+    ],
+    [
+      "Joel Andrews",
+      "Senior Squad",
+      "Scout",
+      "38",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Jason Bamber",
+      "Senior Squad",
+      "Chief Scout",
+      "37",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Gus Allen",
+      "Senior Squad",
+      "Scout",
+      "36",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Luke Beckett",
+      "Senior Squad",
+      "Director of Football",
+      "45",
+      "ENG",
+      "Part Time",
+      "\u00A3340 p/w",
+      "30/6/2027"
+    ],
+    [
+      "Harry Hugo",
+      "Senior Squad",
+      "Owner",
+      "31",
+      "ENG",
+      "-",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Frankie Hobbs",
+      "Senior Squad",
+      "Director",
+      "31",
+      "ENG",
+      "-",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Niall Scanlon",
+      "U21 Squad",
+      "Manager",
+      "30",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Robbie Bernard",
+      "U18 Squad",
+      "Manager",
+      "43",
+      "ENG",
+      "Non-Contract",
+      "N/A",
+      "N/A"
+    ]
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "tactic": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "basis": {
+    "settings": {
+      "Style": "Direct Counter-Attack",
+      "Mentality": "Cautious"
+    },
+    "instructions": [
+      [
+        "Overview",
+        "Passing Directness",
+        "More Direct"
+      ],
+      [
+        "Overview",
+        "Tempo",
+        "Higher"
+      ],
+      [
+        "Overview",
+        "Attacking Width",
+        "Standard"
+      ],
+      [
+        "Overview",
+        "Attacking Transition",
+        "Counter-Attack"
+      ],
+      [
+        "Overview",
+        "Creative Freedom",
+        "Balanced"
+      ],
+      [
+        "Overview",
+        "Time Wasting",
+        "Less Often"
+      ],
+      [
+        "Overview",
+        "Play for Set Pieces",
+        "Keep Ball in Play"
+      ],
+      [
+        "Final Third",
+        "Patience",
+        "Standard"
+      ],
+      [
+        "Final Third",
+        "Shots from Distance",
+        "Balanced"
+      ],
+      [
+        "Final Third",
+        "Crossing Style",
+        "Balanced"
+      ],
+      [
+        "Final Third",
+        "Dribbling",
+        "Balanced"
+      ],
+      [
+        "Progression",
+        "Supporting Runs",
+        "Balanced"
+      ],
+      [
+        "Progression",
+        "Dribbling",
+        "Balanced"
+      ],
+      [
+        "Progression",
+        "Progress Through",
+        "Balanced"
+      ],
+      [
+        "Progression",
+        "Pass Reception",
+        "Pass Into Space"
+      ],
+      [
+        "Buildup",
+        "Build-Up Strategy",
+        "Bypass Press"
+      ],
+      [
+        "Buildup",
+        "Goal Kicks",
+        "Mixed"
+      ],
+      [
+        "Buildup",
+        "GK Distribution (Speed)",
+        "Distribute Quickly"
+      ],
+      [
+        "Buildup",
+        "GK Distribution",
+        "Balanced"
+      ],
+      [
+        "Overview",
+        "Line of Engagement",
+        "Low Block"
+      ],
+      [
+        "Overview",
+        "Defensive Line",
+        "Lower"
+      ],
+      [
+        "Overview",
+        "Defensive Line Behaviour",
+        "Drop Off More"
+      ],
+      [
+        "Overview",
+        "Trigger Press",
+        "More Often"
+      ],
+      [
+        "Overview",
+        "Defensive Transition",
+        "Standard"
+      ],
+      [
+        "Overview",
+        "Tackling",
+        "Get Stuck In"
+      ],
+      [
+        "High Press",
+        "Short Goalkeeper Distribution",
+        "No"
+      ],
+      [
+        "High Press",
+        "Pressing Trap",
+        "Balanced"
+      ],
+      [
+        "Mid Block",
+        "Pressing Trap",
+        "Balanced"
+      ],
+      [
+        "Low Block",
+        "Cross Engagement",
+        "Balanced"
+      ]
+    ]
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "position": "GK",
+      "inPossession": "No-Nonsense Goalkeeper",
+      "outOfPossession": "Goalkeeper",
+      "summary": "A safe, commanding shot-stopper who keeps clean sheets and distributes simply.",
+      "weights": {
+        "chalkboard-stats-expected-goals-prevented-per90": 10,
+        "chalkboard-stats-save-ratio": 8,
+        "chalkboard-stats-mistakes-leading-to-goal": 8,
+        "stats-conceded-per90": 7,
+        "stats-clean-sheets-per90": 7,
+        "chalkboard-stats-pass-completion-ratio": 4,
+        "chalkboard-stats-expected-save-percentage": 3,
+        "chalkboard-stats-clearances-per90": 2
+      },
+      "rationale": "A low block means plenty of shots to face, so shot-stopping output and goals prevented matter most. The no-nonsense role avoids risk, so errors count heavily and passing only needs to be safe."
+    },
+    {
+      "slot": "DCR",
+      "position": "D (C)",
+      "inPossession": "Wide Centre-Back",
+      "outOfPossession": "Centre-Back",
+      "summary": "A wide centre-back who wins duels and clears danger, and recycles the ball safely.",
+      "weights": {
+        "chalkboard-stats-headers-won-per90": 8,
+        "chalkboard-stats-headers-won-ratio": 7,
+        "chalkboard-stats-tackles-completed-per90": 7,
+        "chalkboard-stats-interceptions-per90": 7,
+        "chalkboard-stats-clearances-per90": 7,
+        "chalkboard-stats-tackle-completion-ratio": 6,
+        "chalkboard-stats-shots-blocked-defending-per90": 6,
+        "chalkboard-stats-mistakes-leading-to-goal": 6,
+        "chalkboard-stats-pass-completion-ratio": 4,
+        "chalkboard-stats-possession-lost-per90": 3
+      },
+      "rationale": "In a low block with a Get Stuck In tackling approach, the centre-back is judged on aerial duels, tackles, clearances and blocks. The wide in-possession role adds a small weight on safe passing and not losing the ball."
+    },
+    {
+      "slot": "DC",
+      "position": "D (C)",
+      "inPossession": "No-Nonsense Centre-Back",
+      "outOfPossession": "Covering Centre-Back",
+      "summary": "A cautious covering centre-back who holds the line, wins aerial duels and clears without risk.",
+      "weights": {
+        "chalkboard-stats-headers-won-per90": 8,
+        "chalkboard-stats-headers-won-ratio": 8,
+        "chalkboard-stats-clearances-per90": 8,
+        "chalkboard-stats-interceptions-per90": 8,
+        "chalkboard-stats-mistakes-leading-to-goal": 8,
+        "chalkboard-stats-shots-blocked-defending-per90": 6,
+        "chalkboard-stats-tackle-completion-ratio": 6,
+        "chalkboard-stats-tackles-completed-per90": 5,
+        "chalkboard-stats-possession-lost-per90": 4,
+        "stats-fouls-made": 3
+      },
+      "rationale": "The cover role holds its line and reacts, so interceptions, clearances and aerial ability lead. Mistakes and giving the ball away are penalised because the role is meant to carry minimal risk."
+    },
+    {
+      "slot": "DCL",
+      "position": "D (C)",
+      "inPossession": "Wide Centre-Back",
+      "outOfPossession": "Centre-Back",
+      "summary": "A wide centre-back who wins duels and clears danger, and recycles the ball safely.",
+      "weights": {
+        "chalkboard-stats-headers-won-per90": 8,
+        "chalkboard-stats-headers-won-ratio": 7,
+        "chalkboard-stats-tackles-completed-per90": 7,
+        "chalkboard-stats-interceptions-per90": 7,
+        "chalkboard-stats-clearances-per90": 7,
+        "chalkboard-stats-tackle-completion-ratio": 6,
+        "chalkboard-stats-shots-blocked-defending-per90": 6,
+        "chalkboard-stats-mistakes-leading-to-goal": 6,
+        "chalkboard-stats-pass-completion-ratio": 4,
+        "chalkboard-stats-possession-lost-per90": 3
+      },
+      "rationale": "In a low block with a Get Stuck In tackling approach, the centre-back is judged on aerial duels, tackles, clearances and blocks. The wide in-possession role adds a small weight on safe passing and not losing the ball."
+    },
+    {
+      "slot": "WBR",
+      "position": "WB (R)",
+      "inPossession": "Wing-Back",
+      "outOfPossession": "Holding Wing-Back",
+      "summary": "A tireless right wing-back who supplies crosses on the counter and tracks back when the ball is lost.",
+      "weights": {
+        "chalkboard-stats-open-play-crosses-attempted-per90": 8,
+        "chalkboard-stats-sprints-per90": 7,
+        "chalkboard-stats-distance-covered-per90": 7,
+        "chalkboard-stats-open-play-crosses-completion-ratio": 6,
+        "expected-assists-per90": 6,
+        "chalkboard-stats-tackles-completed-per90": 6,
+        "chalkboard-stats-interceptions-per90": 6,
+        "chalkboard-stats-dribbles-made-per90": 5,
+        "chalkboard-stats-progressive-passes-per90": 5,
+        "chalkboard-stats-possession-won-per90": 5
+      },
+      "rationale": "The in-possession wing-back provides width and crosses, which needs sprints and distance covered on the counter. Out of possession it holds a deeper position, so tackles and interceptions carry weight."
+    },
+    {
+      "slot": "DMR",
+      "position": "DM",
+      "inPossession": "Deep-Lying Playmaker",
+      "outOfPossession": "Defensive Midfielder",
+      "summary": "A deep playmaker who spreads accurate, forward passes and shields the back line.",
+      "weights": {
+        "chalkboard-stats-progressive-passes-per90": 9,
+        "chalkboard-stats-passes-attempted-per90": 7,
+        "chalkboard-stats-pass-completion-ratio": 7,
+        "chalkboard-stats-interceptions-per90": 7,
+        "chalkboard-stats-tackles-completed-per90": 6,
+        "chalkboard-stats-possession-won-per90": 6,
+        "expected-assists-per90": 5,
+        "chalkboard-stats-possession-lost-per90": 5,
+        "chalkboard-stats-tackle-completion-ratio": 4,
+        "chalkboard-stats-key-passes-per90": 4
+      },
+      "rationale": "The Deep-Lying Playmaker starts the direct counters with forward passes, so progressive passing and completion rate lead. The defensive midfield duty adds interceptions, tackles and ball-winning."
+    },
+    {
+      "slot": "DML",
+      "position": "DM",
+      "inPossession": "Defensive Midfielder",
+      "outOfPossession": "Defensive Midfielder",
+      "summary": "A destroyer who screens the defence, wins the ball back and releases it simply.",
+      "weights": {
+        "chalkboard-stats-tackles-completed-per90": 9,
+        "chalkboard-stats-interceptions-per90": 9,
+        "chalkboard-stats-possession-won-per90": 8,
+        "chalkboard-stats-tackle-completion-ratio": 7,
+        "chalkboard-stats-pressures-completed-per90": 6,
+        "chalkboard-stats-shots-blocked-defending-per90": 5,
+        "chalkboard-stats-pass-completion-ratio": 5,
+        "chalkboard-stats-blocks-per90": 4,
+        "chalkboard-stats-possession-lost-per90": 4,
+        "stats-fouls-made": 3
+      },
+      "rationale": "This is a pure screening role in a cautious low block, so ball-winning actions dominate. Safe passing and few turnovers are secondary, as is limiting fouls."
+    },
+    {
+      "slot": "WBL",
+      "position": "WB (L)",
+      "inPossession": "Wing-Back",
+      "outOfPossession": "Wing-Back",
+      "summary": "A hard-running left wing-back who gets forward to cross and defends the flank.",
+      "weights": {
+        "chalkboard-stats-open-play-crosses-attempted-per90": 8,
+        "chalkboard-stats-sprints-per90": 7,
+        "chalkboard-stats-distance-covered-per90": 7,
+        "chalkboard-stats-tackles-completed-per90": 7,
+        "chalkboard-stats-open-play-crosses-completion-ratio": 6,
+        "expected-assists-per90": 6,
+        "chalkboard-stats-interceptions-per90": 6,
+        "chalkboard-stats-dribbles-made-per90": 5,
+        "chalkboard-stats-progressive-passes-per90": 5,
+        "chalkboard-stats-possession-won-per90": 5
+      },
+      "rationale": "This wing-back pushes on to cross and then must recover to defend the whole flank, so work rate and crossing both matter. Tackles are weighted a little higher because the out-of-possession role is a full Wing-Back."
+    },
+    {
+      "slot": "AMR",
+      "position": "AM (R)",
+      "inPossession": "Inside Winger",
+      "outOfPossession": "Attacking Midfielder",
+      "summary": "A creative inside winger who carries the ball into the half-space and creates chances on the break.",
+      "weights": {
+        "expected-assists-per90": 9,
+        "chalkboard-stats-dribbles-made-per90": 8,
+        "chalkboard-stats-key-passes-per90": 7,
+        "chalkboard-stats-assists-per90": 6,
+        "chalkboard-stats-progressive-passes-per90": 6,
+        "non-penalty-expected-goals-per90": 6,
+        "chalkboard-stats-shots-per90": 5,
+        "chalkboard-stats-sprints-per90": 5,
+        "chalkboard-stats-pressures-completed-per90": 3,
+        "chalkboard-stats-possession-lost-per90": 3
+      },
+      "rationale": "The Inside Winger is the creative outlet on the counter, so xA, key passes and dribbles carry the most weight. Some shooting threat and sprinting are included, with a small defensive contribution from the Attacking Midfielder duty."
+    },
+    {
+      "slot": "AML",
+      "position": "AM (L)",
+      "inPossession": "Inside Forward",
+      "outOfPossession": "Splitting Outlet Attacking Midfielder",
+      "summary": "A goal-threatening inside forward who stays high and finishes counter-attacks.",
+      "weights": {
+        "non-penalty-expected-goals-per90": 10,
+        "stats-goals-per90": 8,
+        "chalkboard-stats-shots-per90": 7,
+        "chalkboard-stats-dribbles-made-per90": 7,
+        "chalkboard-stats-sprints-per90": 6,
+        "chalkboard-stats-expected-goals-per-shot": 5,
+        "expected-assists-per90": 5,
+        "chalkboard-stats-shots-on-target-ratio": 4,
+        "chalkboard-stats-offsides": 3,
+        "expected-goals-overperformance": 3
+      },
+      "rationale": "The Inside Forward is a Goal Threat who stays high for counters, so chance quality and goals are weighted highest. Dribbling and sprints reflect the running needed to attack space in a direct system."
+    },
+    {
+      "slot": "ST",
+      "position": "ST (C)",
+      "inPossession": "Deep-Lying Forward",
+      "outOfPossession": "Centre Forward",
+      "summary": "A link-up forward who drops into space, holds the ball up and still gets into scoring positions.",
+      "weights": {
+        "non-penalty-expected-goals-per90": 8,
+        "stats-goals-per90": 6,
+        "expected-assists-per90": 6,
+        "chalkboard-stats-key-passes-per90": 6,
+        "chalkboard-stats-pass-completion-ratio": 6,
+        "chalkboard-stats-shots-per90": 5,
+        "chalkboard-stats-passes-attempted-per90": 5,
+        "chalkboard-stats-progressive-passes-per90": 5,
+        "chalkboard-stats-possession-lost-per90": 5,
+        "chalkboard-stats-pressures-attempted-per90": 3,
+        "chalkboard-stats-headers-won-per90": 3
+      },
+      "rationale": "The Deep-Lying Forward must both link play and score, so xG and goals are balanced with xA, key passes and pass completion. Holding the ball up under direct play means keeping turnovers low."
+    }
+  ]
+}

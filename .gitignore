@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated from your own save. The fixture data used by the tests is under fixtures/.
+/data/
+
+# Studio working files: the approved design and journeys are kept, scratch is not.
+.agents/studio/evidence/
+.agents/studio/work/built/
+.agents/studio/work/research/
+.agents/studio/work/verify/
+.agents/studio/design/directions/
+.agents/studio/**/*.webm
+.agents/studio/**/*.mp4
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Release artifacts
+/dist/

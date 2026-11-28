@@ -1,0 +1,118 @@
+{
+  "screen": "RecruitmentTransferHistoryReport",
+  "exportedAt": "2026-11-18T09:40:20",
+  "itemCount": 4,
+  "rowCount": 4,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "date",
+      "Label": "Date",
+      "Hint": ""
+    },
+    {
+      "Id": "player-name",
+      "Label": "PL",
+      "Hint": ""
+    },
+    {
+      "Id": "buying-team",
+      "Label": "To",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-overall-appearances",
+      "Label": "Apps",
+      "Hint": ""
+    },
+    {
+      "Id": "goals",
+      "Label": "Goals",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-overall-assists",
+      "Label": "Assists",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-player-of-the-match",
+      "Label": "PoM",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-red-cards",
+      "Label": "Red",
+      "Hint": ""
+    },
+    {
+      "Id": "yellow-cards",
+      "Label": "Yel",
+      "Hint": ""
+    },
+    {
+      "Id": "average-rating",
+      "Label": "Rating",
+      "Hint": ""
+    },
+    {
+      "Id": "fee",
+      "Label": "Fee",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "28/6/2026",
+      "Harry Cooksley",
+      "Free Agent",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "6/7/2026",
+      "Ogo Obi",
+      "Dulwich Hamlet",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Erion Zabeli",
+      "Free Agent",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Owen Dean",
+      "Yeovil",
+      "0 (1)",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      ""
+    ]
+  ]
+}

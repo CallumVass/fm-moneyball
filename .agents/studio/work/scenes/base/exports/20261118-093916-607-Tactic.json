@@ -1,0 +1,174 @@
+{
+  "exportedAt": "2026-11-18T09:39:16",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    }
+  ],
+  "instructions": [
+    {
+      "phase": "Overview",
+      "instruction": "Passing Directness",
+      "value": "More Direct"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Tempo",
+      "value": "Higher"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Attacking Width",
+      "value": "Standard"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Attacking Transition",
+      "value": "Counter-Attack"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Creative Freedom",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Time Wasting",
+      "value": "Less Often"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Play for Set Pieces",
+      "value": "Keep Ball in Play"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Patience",
+      "value": "Standard"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Shots from Distance",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Crossing Style",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Dribbling",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Supporting Runs",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Dribbling",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Progress Through",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Pass Reception",
+      "value": "Pass Into Space"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "Build-Up Strategy",
+      "value": "Bypass Press"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "Goal Kicks",
+      "value": "Mixed"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "GK Distribution (Speed)",
+      "value": "Distribute Quickly"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "GK Distribution",
+      "value": "Balanced"
+    }
+  ],
+  "rolePicker": null
+}

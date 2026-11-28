@@ -1,0 +1,90 @@
+{
+  "screens": [
+    {
+      "id": "home",
+      "title": "Home",
+      "route": "#home",
+      "purpose": "Where the team is weak, what the club can spend, and the first moves to consider",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ],
+      "states": {
+        "empty": "Nothing has been collected from the game yet"
+      }
+    },
+    {
+      "id": "slot",
+      "title": "Slot",
+      "route": "#slot-DML",
+      "purpose": "What one slot needs, everyone who can play it ranked on one scale, and a head-to-head",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ],
+      "states": {
+        "nobody": "A slot no squad player can play (WBR)"
+      }
+    },
+    {
+      "id": "targets",
+      "title": "Targets",
+      "route": "#targets",
+      "purpose": "Every scored target in one sortable table, for whichever slot",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ]
+    },
+    {
+      "id": "sell",
+      "title": "Sell",
+      "route": "#sell",
+      "purpose": "The case for selling each squad player, and what ticked sales would free up",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "Transfers",
+      "route": "#transfers",
+      "purpose": "The season's done deals in and out with fees, what they came to, and how each signing fits now",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ]
+    },
+    {
+      "id": "player",
+      "title": "Player",
+      "route": "#player-2000135239",
+      "purpose": "One player: his fit in each slot he can play and the stats behind it",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ]
+    },
+    {
+      "id": "tactic",
+      "title": "Tactic",
+      "route": "#tactic",
+      "purpose": "The tactic as read from the game: both roles per slot and the team instructions",
+      "devices": [
+        "desktop",
+        "tablet",
+        "phone"
+      ],
+      "states": {
+        "changed": "A role was changed in the game after the player profiles were drafted"
+      }
+    }
+  ]
+}

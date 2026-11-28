@@ -1,0 +1,5 @@
+{
+  "needed": false,
+  "why": "The app reads exports and draws ranked lists; nothing moves between states, so no order of steps can go wrong.",
+  "at": "2026-11-18T10:31:46.221Z"
+}

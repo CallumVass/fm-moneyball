@@ -1,0 +1,57 @@
+{
+  "home": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.499Z",
+    "departures": []
+  },
+  "home--empty": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.536Z",
+    "departures": []
+  },
+  "slot": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.570Z",
+    "departures": []
+  },
+  "slot--nobody": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.604Z",
+    "departures": []
+  },
+  "targets": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.642Z",
+    "departures": []
+  },
+  "sell": {
+    "status": "built",
+    "at": "2026-11-18T11:15:46.802Z",
+    "departures": [
+      {
+        "what": "No Budgets form: the person decided the game is the source of truth, so nothing is typed in",
+        "accepted": false
+      }
+    ]
+  },
+  "player": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.716Z",
+    "departures": []
+  },
+  "tactic": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.754Z",
+    "departures": []
+  },
+  "tactic--changed": {
+    "status": "built",
+    "at": "2026-11-18T10:50:15.792Z",
+    "departures": []
+  },
+  "transfers": {
+    "status": "built",
+    "at": "2026-11-18T11:32:57.876Z",
+    "departures": []
+  }
+}

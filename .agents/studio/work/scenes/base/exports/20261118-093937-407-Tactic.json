@@ -1,0 +1,190 @@
+{
+  "exportedAt": "2026-11-18T09:39:37",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "inPossessionRole": "NGK",
+      "outOfPossessionRole": "GK",
+      "player": null
+    },
+    {
+      "slot": "DCR",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "DC",
+      "inPossessionRole": "NCB",
+      "outOfPossessionRole": "CCB",
+      "player": null
+    },
+    {
+      "slot": "DCL",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "WBR",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "HWB",
+      "player": null
+    },
+    {
+      "slot": "DMR",
+      "inPossessionRole": "DLP",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "DML",
+      "inPossessionRole": "DM",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "WBL",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "WB",
+      "player": null
+    },
+    {
+      "slot": "AMR",
+      "inPossessionRole": "IW",
+      "outOfPossessionRole": "AM",
+      "player": null
+    },
+    {
+      "slot": "AML",
+      "inPossessionRole": "IF",
+      "outOfPossessionRole": "SAM",
+      "player": null
+    },
+    {
+      "slot": "ST",
+      "inPossessionRole": "DLF",
+      "outOfPossessionRole": "CFD",
+      "player": null
+    }
+  ],
+  "instructions": [],
+  "rolePicker": {
+    "detailTexts": [
+      "Role Ability",
+      "Good",
+      "The main job of the Centre-Back is to stop the opposing attackers from playing and to clear the ball from danger when required.",
+      "Key Attributes",
+      "Heading",
+      "10",
+      "Marking",
+      "11",
+      "Tackling",
+      "11",
+      "Anticipation",
+      "10",
+      "Positioning",
+      "10",
+      "Strength",
+      "11",
+      "Jumping Reach",
+      "10",
+      "Player Instructions",
+      "Centre-Back"
+    ],
+    "keyAttributes": [
+      "Heading",
+      "Marking",
+      "Tackling",
+      "Anticipation",
+      "Positioning",
+      "Strength",
+      "Jumping Reach"
+    ],
+    "options": [
+      {
+        "role": "Centre-Back",
+        "traits": []
+      },
+      {
+        "role": "Stopping Centre-Back",
+        "traits": [
+          "Steps Out",
+          "Assertive"
+        ]
+      },
+      {
+        "role": "Covering Centre-Back",
+        "traits": [
+          "Holds Position",
+          "Cautious"
+        ]
+      },
+      {
+        "role": "Wide Centre-Back",
+        "traits": []
+      },
+      {
+        "role": "Stopping Wide Centre-Back",
+        "traits": [
+          "Steps Out",
+          "Assertive"
+        ]
+      },
+      {
+        "role": "Covering Wide Centre-Back",
+        "traits": [
+          "Holds Position",
+          "Cautious"
+        ]
+      }
+    ],
+    "allTexts": [
+      "Role Ability",
+      "Good",
+      "The main job of the Centre-Back is to stop the opposing attackers from playing and to clear the ball from danger when required.",
+      "Key Attributes",
+      "Heading",
+      "10",
+      "Marking",
+      "11",
+      "Tackling",
+      "11",
+      "Anticipation",
+      "10",
+      "Positioning",
+      "10",
+      "Strength",
+      "11",
+      "Jumping Reach",
+      "10",
+      "Player Instructions",
+      "Centre-Back",
+      "Out of Possession Role",
+      "D (C)",
+      "Apply to",
+      "Position",
+      "Personalised",
+      "All players in this position (D (C)) will use this Role.",
+      "Centre-Back",
+      "Stopping Centre-Back",
+      "Steps Out",
+      "Assertive",
+      "Covering Centre-Back",
+      "Holds Position",
+      "Cautious",
+      "Wide Centre-Back",
+      "Stopping Wide Centre-Back",
+      "Steps Out",
+      "Assertive",
+      "Covering Wide Centre-Back",
+      "Holds Position",
+      "Cautious"
+    ]
+  }
+}

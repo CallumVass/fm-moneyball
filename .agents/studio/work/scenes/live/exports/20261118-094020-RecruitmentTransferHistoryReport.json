@@ -1,0 +1,196 @@
+{
+  "screen": "RecruitmentTransferHistoryReport",
+  "exportedAt": "2026-11-18T09:40:20",
+  "itemCount": 10,
+  "rowCount": 10,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "date",
+      "Label": "Date",
+      "Hint": ""
+    },
+    {
+      "Id": "player-name",
+      "Label": "PL",
+      "Hint": ""
+    },
+    {
+      "Id": "selling-team",
+      "Label": "From",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-overall-appearances",
+      "Label": "Apps",
+      "Hint": ""
+    },
+    {
+      "Id": "goals",
+      "Label": "Goals",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-overall-assists",
+      "Label": "Assists",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-player-of-the-match",
+      "Label": "PoM",
+      "Hint": ""
+    },
+    {
+      "Id": "stats-red-cards",
+      "Label": "Red",
+      "Hint": ""
+    },
+    {
+      "Id": "yellow-cards",
+      "Label": "Yel",
+      "Hint": ""
+    },
+    {
+      "Id": "average-rating",
+      "Label": "Rating",
+      "Hint": ""
+    },
+    {
+      "Id": "fee",
+      "Label": "Fee",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "3/8/2026",
+      "Brad Withers",
+      "Free Agent",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "8/8/2026",
+      "Brinley Dugan-Poore",
+      "Free Agent",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Sam Hutchinson",
+      "Wimbledon",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "6.19",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Jack Spong",
+      "Worthing",
+      "1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "7.50",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "George Alexander",
+      "Hornchurch",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "6.19",
+      "\u00A35K"
+    ],
+    [
+      "13/7/2026",
+      "Louie Holzman",
+      "Farnborough",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "7.19",
+      "\u00A30"
+    ],
+    [
+      "3/7/2026",
+      "James Shaw",
+      "Long Eaton",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Miles Obodo",
+      "Reading",
+      "0 (1)",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "7.30",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Harley Platel",
+      "Fulham",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ],
+    [
+      "13/7/2026",
+      "Quinn Schutter",
+      "Fulham",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "\u00A30"
+    ]
+  ]
+}

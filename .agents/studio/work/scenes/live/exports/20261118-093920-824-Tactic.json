@@ -1,0 +1,178 @@
+{
+  "exportedAt": "2026-11-18T09:39:20",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "inPossessionRole": "NGK",
+      "outOfPossessionRole": "GK",
+      "player": null
+    },
+    {
+      "slot": "DCR",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "DC",
+      "inPossessionRole": "NCB",
+      "outOfPossessionRole": "CCB",
+      "player": null
+    },
+    {
+      "slot": "DCL",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "WBR",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "HWB",
+      "player": null
+    },
+    {
+      "slot": "DMR",
+      "inPossessionRole": "DLP",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "DML",
+      "inPossessionRole": "DM",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "WBL",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "WB",
+      "player": null
+    },
+    {
+      "slot": "AMR",
+      "inPossessionRole": "IW",
+      "outOfPossessionRole": "AM",
+      "player": null
+    },
+    {
+      "slot": "AML",
+      "inPossessionRole": "IF",
+      "outOfPossessionRole": "SAM",
+      "player": null
+    },
+    {
+      "slot": "ST",
+      "inPossessionRole": "DLF",
+      "outOfPossessionRole": "CFD",
+      "player": null
+    }
+  ],
+  "instructions": [],
+  "rolePicker": {
+    "detailTexts": [
+      "Role Ability",
+      "Fairly Good",
+      "Careful",
+      "Holds Position",
+      "The No-Nonsense Goalkeeper adopts a cautious approach, preferring to stay nearer to their goal and taking as few risks as possible with the ball at their feet when put under pressure.",
+      "Key Attributes",
+      "Handling",
+      "8",
+      "Aerial Reach",
+      "9",
+      "Command Of Area",
+      "10",
+      "Communication",
+      "9",
+      "Positioning",
+      "6",
+      "Reflexes",
+      "11",
+      "Agility",
+      "8",
+      "Concentration",
+      "9",
+      "Player Instructions",
+      "Take Fewer Risks",
+      "Dribble less often.",
+      "No-Nonsense Goalkeeper"
+    ],
+    "keyAttributes": [
+      "Handling",
+      "Aerial Reach",
+      "Command Of Area",
+      "Communication",
+      "Positioning",
+      "Reflexes",
+      "Agility",
+      "Concentration"
+    ],
+    "options": [
+      {
+        "role": "Goalkeeper",
+        "traits": []
+      },
+      {
+        "role": "Ball-Playing Goalkeeper",
+        "traits": [
+          "Expressive",
+          "Roaming"
+        ]
+      },
+      {
+        "role": "No-Nonsense Goalkeeper",
+        "traits": [
+          "Careful",
+          "Holds Position"
+        ]
+      }
+    ],
+    "allTexts": [
+      "Role Ability",
+      "Fairly Good",
+      "Careful",
+      "Holds Position",
+      "The No-Nonsense Goalkeeper adopts a cautious approach, preferring to stay nearer to their goal and taking as few risks as possible with the ball at their feet when put under pressure.",
+      "Key Attributes",
+      "Handling",
+      "8",
+      "Aerial Reach",
+      "9",
+      "Command Of Area",
+      "10",
+      "Communication",
+      "9",
+      "Positioning",
+      "6",
+      "Reflexes",
+      "11",
+      "Agility",
+      "8",
+      "Concentration",
+      "9",
+      "Player Instructions",
+      "Take Fewer Risks",
+      "Dribble less often.",
+      "No-Nonsense Goalkeeper",
+      "In Possession Role",
+      "GK",
+      "Apply to",
+      "Position",
+      "Personalised",
+      "All players in this position (GK) will use this Role.",
+      "Goalkeeper",
+      "Ball-Playing Goalkeeper",
+      "Expressive",
+      "Roaming",
+      "No-Nonsense Goalkeeper",
+      "Careful",
+      "Holds Position"
+    ]
+  }
+}

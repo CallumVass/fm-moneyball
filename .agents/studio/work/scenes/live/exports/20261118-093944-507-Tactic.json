@@ -1,0 +1,196 @@
+{
+  "exportedAt": "2026-11-18T09:39:44",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "inPossessionRole": "NGK",
+      "outOfPossessionRole": "GK",
+      "player": null
+    },
+    {
+      "slot": "DCR",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "DC",
+      "inPossessionRole": "NCB",
+      "outOfPossessionRole": "CCB",
+      "player": null
+    },
+    {
+      "slot": "DCL",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "WBR",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "HWB",
+      "player": null
+    },
+    {
+      "slot": "DMR",
+      "inPossessionRole": "DLP",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "DML",
+      "inPossessionRole": "DM",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "WBL",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "WB",
+      "player": null
+    },
+    {
+      "slot": "AMR",
+      "inPossessionRole": "IW",
+      "outOfPossessionRole": "AM",
+      "player": null
+    },
+    {
+      "slot": "AML",
+      "inPossessionRole": "IF",
+      "outOfPossessionRole": "SAM",
+      "player": null
+    },
+    {
+      "slot": "ST",
+      "inPossessionRole": "DLF",
+      "outOfPossessionRole": "CFD",
+      "player": null
+    }
+  ],
+  "instructions": [],
+  "rolePicker": {
+    "detailTexts": [
+      "Role Ability",
+      "Good",
+      "Holds Position",
+      "Expressive",
+      "Operating in the space between the defence and the midfield, the Deep-Lying Playmaker aims to initiate attacking moves via pinpoint passes to players positioned higher up the pitch.",
+      "Key Attributes",
+      "Passing",
+      "9",
+      "Vision",
+      "7",
+      "Decisions",
+      "9",
+      "First Touch",
+      "9",
+      "Technique",
+      "11",
+      "Teamwork",
+      "15",
+      "Composure",
+      "10",
+      "Player Instructions",
+      "Take More Risks",
+      "Deep-Lying Playmaker"
+    ],
+    "keyAttributes": [
+      "Passing",
+      "Vision",
+      "Decisions",
+      "First Touch",
+      "Technique",
+      "Teamwork",
+      "Composure"
+    ],
+    "options": [
+      {
+        "role": "Defensive Midfielder",
+        "traits": [
+          "Holds Position",
+          "Careful"
+        ]
+      },
+      {
+        "role": "Deep-Lying Playmaker",
+        "traits": [
+          "Holds Position",
+          "Expressive"
+        ]
+      },
+      {
+        "role": "Box-To-Box Midfielder",
+        "traits": [
+          "Moves Up to AMC",
+          "Goal Threat"
+        ]
+      },
+      {
+        "role": "Half Back",
+        "traits": [
+          "Moves Back to CB",
+          "Careful"
+        ]
+      },
+      {
+        "role": "Box-To-Box Playmaker",
+        "traits": [
+          "Moves Up to AMC",
+          "Creative Threat"
+        ]
+      }
+    ],
+    "allTexts": [
+      "Role Ability",
+      "Good",
+      "Holds Position",
+      "Expressive",
+      "Operating in the space between the defence and the midfield, the Deep-Lying Playmaker aims to initiate attacking moves via pinpoint passes to players positioned higher up the pitch.",
+      "Key Attributes",
+      "Passing",
+      "9",
+      "Vision",
+      "7",
+      "Decisions",
+      "9",
+      "First Touch",
+      "9",
+      "Technique",
+      "11",
+      "Teamwork",
+      "15",
+      "Composure",
+      "10",
+      "Player Instructions",
+      "Take More Risks",
+      "Deep-Lying Playmaker",
+      "In Possession Role",
+      "DM",
+      "Apply to",
+      "Position",
+      "Personalised",
+      "All players in this position (DM) will use this Role.",
+      "Defensive Midfielder",
+      "Holds Position",
+      "Careful",
+      "Deep-Lying Playmaker",
+      "Holds Position",
+      "Expressive",
+      "Box-To-Box Midfielder",
+      "Moves Up to AMC",
+      "Goal Threat",
+      "Half Back",
+      "Moves Back to CB",
+      "Careful",
+      "Box-To-Box Playmaker",
+      "Moves Up to AMC",
+      "Creative Threat"
+    ]
+  }
+}

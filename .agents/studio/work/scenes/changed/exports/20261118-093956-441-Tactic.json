@@ -1,0 +1,165 @@
+{
+  "exportedAt": "2026-11-18T09:39:56",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "inPossessionRole": "NGK",
+      "outOfPossessionRole": "GK",
+      "player": null
+    },
+    {
+      "slot": "DCR",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "DC",
+      "inPossessionRole": "NCB",
+      "outOfPossessionRole": "CCB",
+      "player": null
+    },
+    {
+      "slot": "DCL",
+      "inPossessionRole": "WCB",
+      "outOfPossessionRole": "CB",
+      "player": null
+    },
+    {
+      "slot": "WBR",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "HWB",
+      "player": null
+    },
+    {
+      "slot": "DMR",
+      "inPossessionRole": "DLP",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "DML",
+      "inPossessionRole": "DM",
+      "outOfPossessionRole": "DM",
+      "player": null
+    },
+    {
+      "slot": "WBL",
+      "inPossessionRole": "WB",
+      "outOfPossessionRole": "WB",
+      "player": null
+    },
+    {
+      "slot": "AMR",
+      "inPossessionRole": "IW",
+      "outOfPossessionRole": "AM",
+      "player": null
+    },
+    {
+      "slot": "AML",
+      "inPossessionRole": "IF",
+      "outOfPossessionRole": "SAM",
+      "player": null
+    },
+    {
+      "slot": "ST",
+      "inPossessionRole": "DLF",
+      "outOfPossessionRole": "CFD",
+      "player": null
+    }
+  ],
+  "instructions": [],
+  "rolePicker": {
+    "detailTexts": [
+      "Role Ability",
+      "Good",
+      "The Wing-Back is expected to defend the wide areas for their team.",
+      "Key Attributes",
+      "Marking",
+      "10",
+      "Tackling",
+      "12",
+      "Anticipation",
+      "10",
+      "Positioning",
+      "11",
+      "Teamwork",
+      "11",
+      "Acceleration",
+      "10",
+      "Stamina",
+      "9",
+      "Player Instructions",
+      "Wing-Back"
+    ],
+    "keyAttributes": [
+      "Marking",
+      "Tackling",
+      "Anticipation",
+      "Positioning",
+      "Teamwork",
+      "Acceleration",
+      "Stamina"
+    ],
+    "options": [
+      {
+        "role": "Wing-Back",
+        "traits": []
+      },
+      {
+        "role": "Pressing Wing-Back",
+        "traits": [
+          "Moves Up",
+          "Assertive"
+        ]
+      },
+      {
+        "role": "Holding Wing-Back",
+        "traits": [
+          "Holds Position",
+          "Cautious"
+        ]
+      }
+    ],
+    "allTexts": [
+      "Role Ability",
+      "Good",
+      "The Wing-Back is expected to defend the wide areas for their team.",
+      "Key Attributes",
+      "Marking",
+      "10",
+      "Tackling",
+      "12",
+      "Anticipation",
+      "10",
+      "Positioning",
+      "11",
+      "Teamwork",
+      "11",
+      "Acceleration",
+      "10",
+      "Stamina",
+      "9",
+      "Player Instructions",
+      "Wing-Back",
+      "Out of Possession Role",
+      "WB (L)",
+      "Apply to",
+      "Position",
+      "Personalised",
+      "All players in this position (WB (L)) will use this Role.",
+      "Wing-Back",
+      "Pressing Wing-Back",
+      "Moves Up",
+      "Assertive",
+      "Holding Wing-Back",
+      "Holds Position",
+      "Cautious"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "screen": "RecruitmentTransferHistoryReport",
+  "exportedAt": "2026-11-18T09:40:20",
+  "itemCount": 2,
+  "rowCount": 2,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "person-name",
+      "Label": "Player",
+      "Hint": ""
+    },
+    {
+      "Id": "to-club-shortname",
+      "Label": "To",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "Noah Muwana",
+      "AFC"
+    ],
+    [
+      "Paris Lock",
+      "D\u0026R"
+    ]
+  ]
+}

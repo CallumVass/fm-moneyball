@@ -1,0 +1,1048 @@
+{
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "GK",
+      "position": "GK",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "NGK",
+        "role": "No-Nonsense Goalkeeper"
+      },
+      "outOfPossession": {
+        "abbreviation": "GK",
+        "role": "Goalkeeper"
+      }
+    },
+    {
+      "slot": "DCR",
+      "position": "D (C)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "WCB",
+        "role": "Wide Centre-Back"
+      },
+      "outOfPossession": {
+        "abbreviation": "CB",
+        "role": "Centre-Back"
+      }
+    },
+    {
+      "slot": "DC",
+      "position": "D (C)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "NCB",
+        "role": "No-Nonsense Centre-Back"
+      },
+      "outOfPossession": {
+        "abbreviation": "CCB",
+        "role": "Covering Centre-Back"
+      }
+    },
+    {
+      "slot": "DCL",
+      "position": "D (C)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "WCB",
+        "role": "Wide Centre-Back"
+      },
+      "outOfPossession": {
+        "abbreviation": "CB",
+        "role": "Centre-Back"
+      }
+    },
+    {
+      "slot": "WBR",
+      "position": "WB (R)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "WB",
+        "role": "Wing-Back"
+      },
+      "outOfPossession": {
+        "abbreviation": "HWB",
+        "role": "Holding Wing-Back"
+      }
+    },
+    {
+      "slot": "DMR",
+      "position": "DM",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "DLP",
+        "role": "Deep-Lying Playmaker"
+      },
+      "outOfPossession": {
+        "abbreviation": "DM",
+        "role": "Defensive Midfielder"
+      }
+    },
+    {
+      "slot": "DML",
+      "position": "DM",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "DM",
+        "role": "Defensive Midfielder"
+      },
+      "outOfPossession": {
+        "abbreviation": "DM",
+        "role": "Defensive Midfielder"
+      }
+    },
+    {
+      "slot": "WBL",
+      "position": "WB (L)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "WB",
+        "role": "Wing-Back"
+      },
+      "outOfPossession": {
+        "abbreviation": "WB",
+        "role": "Wing-Back"
+      }
+    },
+    {
+      "slot": "AMR",
+      "position": "AM (R)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "IW",
+        "role": "Inside Winger"
+      },
+      "outOfPossession": {
+        "abbreviation": "AM",
+        "role": "Attacking Midfielder"
+      }
+    },
+    {
+      "slot": "AML",
+      "position": "AM (L)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "IF",
+        "role": "Inside Forward"
+      },
+      "outOfPossession": {
+        "abbreviation": "SAM",
+        "role": "Splitting Outlet Attacking Midfielder"
+      }
+    },
+    {
+      "slot": "ST",
+      "position": "ST (C)",
+      "player": null,
+      "inPossession": {
+        "abbreviation": "DLF",
+        "role": "Deep-Lying Forward"
+      },
+      "outOfPossession": {
+        "abbreviation": "CFD",
+        "role": "Centre Forward"
+      }
+    }
+  ],
+  "instructions": [
+    {
+      "phase": "Overview",
+      "instruction": "Passing Directness",
+      "value": "More Direct"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Tempo",
+      "value": "Higher"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Attacking Width",
+      "value": "Standard"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Attacking Transition",
+      "value": "Counter-Attack"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Creative Freedom",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Time Wasting",
+      "value": "Less Often"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Play for Set Pieces",
+      "value": "Keep Ball in Play"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Patience",
+      "value": "Standard"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Shots from Distance",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Crossing Style",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Final Third",
+      "instruction": "Dribbling",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Supporting Runs",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Dribbling",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Progress Through",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Progression",
+      "instruction": "Pass Reception",
+      "value": "Pass Into Space"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "Build-Up Strategy",
+      "value": "Bypass Press"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "Goal Kicks",
+      "value": "Mixed"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "GK Distribution (Speed)",
+      "value": "Distribute Quickly"
+    },
+    {
+      "phase": "Buildup",
+      "instruction": "GK Distribution",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Line of Engagement",
+      "value": "Low Block"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Line",
+      "value": "Lower"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Line Behaviour",
+      "value": "Drop Off More"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Trigger Press",
+      "value": "More Often"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Transition",
+      "value": "Standard"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Tackling",
+      "value": "Get Stuck In"
+    },
+    {
+      "phase": "High Press",
+      "instruction": "Short Goalkeeper Distribution",
+      "value": "No"
+    },
+    {
+      "phase": "High Press",
+      "instruction": "Pressing Trap",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Mid Block",
+      "instruction": "Pressing Trap",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Low Block",
+      "instruction": "Cross Engagement",
+      "value": "Balanced"
+    }
+  ],
+  "roles": [
+    {
+      "name": "No-Nonsense Goalkeeper",
+      "phase": "inPossession",
+      "position": "GK",
+      "traits": [
+        "Careful",
+        "Holds Position"
+      ],
+      "description": "The No-Nonsense Goalkeeper adopts a cautious approach, preferring to stay nearer to their goal and taking as few risks as possible with the ball at their feet when put under pressure.",
+      "keyAttributes": [
+        "Handling",
+        "Aerial Reach",
+        "Command Of Area",
+        "Communication",
+        "Positioning",
+        "Reflexes",
+        "Agility",
+        "Concentration"
+      ],
+      "alternatives": [
+        {
+          "name": "Goalkeeper",
+          "traits": []
+        },
+        {
+          "name": "Ball-Playing Goalkeeper",
+          "traits": [
+            "Expressive",
+            "Roaming"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goalkeeper",
+      "phase": "outOfPossession",
+      "position": "GK",
+      "traits": [],
+      "description": "The goalkeeper role focuses on protecting their goal and making saves from shots and crosses. They are the last line of defence and are relied upon to help the team keep clean sheets.",
+      "keyAttributes": [
+        "Handling",
+        "Aerial Reach",
+        "Command Of Area",
+        "Communication",
+        "Positioning",
+        "Reflexes",
+        "Agility",
+        "Concentration"
+      ],
+      "alternatives": [
+        {
+          "name": "Sweeper Keeper",
+          "traits": [
+            "Comes Off Line",
+            "Proactive"
+          ]
+        },
+        {
+          "name": "Line-Holding Keeper",
+          "traits": [
+            "Stays on Line",
+            "Reactive"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wide Centre-Back",
+      "phase": "inPossession",
+      "position": "D (C)",
+      "traits": [
+        "Holds Position",
+        "Stays Wide"
+      ],
+      "description": "Alongside providing defensive protection to the team, the Wide Centre-Back is encouraged to provide width in possession and support to their wide attacking teammates ahead of them, often offering a recycling passing option from deep.",
+      "keyAttributes": [
+        "Heading",
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Positioning",
+        "Strength",
+        "Jumping Reach"
+      ],
+      "alternatives": [
+        {
+          "name": "Centre-Back",
+          "traits": [
+            "Holds Position"
+          ]
+        },
+        {
+          "name": "Advanced Centre-Back",
+          "traits": [
+            "Moves up to DM",
+            "Expressive"
+          ]
+        },
+        {
+          "name": "Ball-Playing Centre-Back",
+          "traits": [
+            "Expressive",
+            "Holds Position"
+          ]
+        },
+        {
+          "name": "No-Nonsense Centre-Back",
+          "traits": [
+            "Holds Position",
+            "Careful"
+          ]
+        },
+        {
+          "name": "Overlapping Centre-Back",
+          "traits": [
+            "Gets Further Forward",
+            "Stays Wide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Centre-Back",
+      "phase": "outOfPossession",
+      "position": "D (C)",
+      "traits": [],
+      "description": "The main job of the Centre-Back is to stop the opposing attackers from playing and to clear the ball from danger when required.",
+      "keyAttributes": [
+        "Heading",
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Positioning",
+        "Strength",
+        "Jumping Reach"
+      ],
+      "alternatives": [
+        {
+          "name": "Stopping Centre-Back",
+          "traits": [
+            "Steps Out",
+            "Assertive"
+          ]
+        },
+        {
+          "name": "Covering Centre-Back",
+          "traits": [
+            "Holds Position",
+            "Cautious"
+          ]
+        },
+        {
+          "name": "Wide Centre-Back",
+          "traits": []
+        },
+        {
+          "name": "Stopping Wide Centre-Back",
+          "traits": [
+            "Steps Out",
+            "Assertive"
+          ]
+        },
+        {
+          "name": "Covering Wide Centre-Back",
+          "traits": [
+            "Holds Position",
+            "Cautious"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "No-Nonsense Centre-Back",
+      "phase": "inPossession",
+      "position": "D (C)",
+      "traits": [
+        "Holds Position",
+        "Careful"
+      ],
+      "description": "The No-Nonsense Centre-Back is focused on being the last outfield protection a team has, being in a position to be ready to defend at any moment, while also looking to minimize the amount of risks they take with the ball at their feet.",
+      "keyAttributes": [
+        "Heading",
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Positioning",
+        "Strength",
+        "Jumping Reach"
+      ],
+      "alternatives": [
+        {
+          "name": "Centre-Back",
+          "traits": [
+            "Holds Position"
+          ]
+        },
+        {
+          "name": "Advanced Centre-Back",
+          "traits": [
+            "Moves up to DM",
+            "Expressive"
+          ]
+        },
+        {
+          "name": "Ball-Playing Centre-Back",
+          "traits": [
+            "Expressive",
+            "Holds Position"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Covering Centre-Back",
+      "phase": "outOfPossession",
+      "position": "D (C)",
+      "traits": [
+        "Holds Position",
+        "Cautious"
+      ],
+      "description": "As a Cover, the Centre-Back is asked to adopt a more cautious approach, holding their line and waiting to react to the opposition attacker's movements.",
+      "keyAttributes": [
+        "Heading",
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Decisions",
+        "Positioning",
+        "Strength",
+        "Pace"
+      ],
+      "alternatives": [
+        {
+          "name": "Centre-Back",
+          "traits": []
+        },
+        {
+          "name": "Stopping Centre-Back",
+          "traits": [
+            "Steps Out",
+            "Assertive"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wing-Back",
+      "phase": "inPossession",
+      "position": "WB (L)",
+      "traits": [
+        "Gets Further Forward",
+        "Stays Wide"
+      ],
+      "description": "The Wing-Back combines the responsibilities of a Full-Back and a Winger, providing width to the team throughout the attack.",
+      "keyAttributes": [
+        "Crossing",
+        "Marking",
+        "Tackling",
+        "Teamwork",
+        "Work Rate",
+        "Acceleration",
+        "Stamina",
+        "Pace"
+      ],
+      "alternatives": [
+        {
+          "name": "Advanced Wing-Back",
+          "traits": [
+            "Gets Further Forward",
+            "Stays Wide"
+          ]
+        },
+        {
+          "name": "Inside Wing-Back",
+          "traits": [
+            "Holds Position",
+            "Moves Inside to DM"
+          ]
+        },
+        {
+          "name": "Playmaking Wing-Back",
+          "traits": [
+            "Moves Inside to DM",
+            "Expressive"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Holding Wing-Back",
+      "phase": "outOfPossession",
+      "position": "WB (R)",
+      "traits": [
+        "Holds Position",
+        "Cautious"
+      ],
+      "description": "As a Holder, the Wing-Back is asked to hold a deeper position while their team is defending higher up the pitch, in order to provide additional protection against direct attacks.",
+      "keyAttributes": [
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Decisions",
+        "Positioning",
+        "Acceleration",
+        "Concentration"
+      ],
+      "alternatives": [
+        {
+          "name": "Wing-Back",
+          "traits": []
+        },
+        {
+          "name": "Pressing Wing-Back",
+          "traits": [
+            "Moves Up",
+            "Assertive"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deep-Lying Playmaker",
+      "phase": "inPossession",
+      "position": "DM",
+      "traits": [
+        "Holds Position",
+        "Expressive"
+      ],
+      "description": "Operating in the space between the defence and the midfield, the Deep-Lying Playmaker aims to initiate attacking moves via pinpoint passes to players positioned higher up the pitch.",
+      "keyAttributes": [
+        "Passing",
+        "Vision",
+        "Decisions",
+        "First Touch",
+        "Technique",
+        "Teamwork",
+        "Composure"
+      ],
+      "alternatives": [
+        {
+          "name": "Defensive Midfielder",
+          "traits": [
+            "Holds Position",
+            "Careful"
+          ]
+        },
+        {
+          "name": "Box-To-Box Midfielder",
+          "traits": [
+            "Moves Up to AMC",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Half Back",
+          "traits": [
+            "Moves Back to CB",
+            "Careful"
+          ]
+        },
+        {
+          "name": "Box-To-Box Playmaker",
+          "traits": [
+            "Moves Up to AMC",
+            "Creative Threat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defensive Midfielder",
+      "phase": "outOfPossession",
+      "position": "DM",
+      "traits": [],
+      "description": "The Defensive Midfielder's main responsibility out of possession is position themselves in front of the team's defence and help protect them from attacking threats.",
+      "keyAttributes": [
+        "Tackling",
+        "Anticipation",
+        "Decisions",
+        "Positioning",
+        "Teamwork",
+        "Work Rate"
+      ],
+      "alternatives": [
+        {
+          "name": "Dropping Defensive Midfielder",
+          "traits": [
+            "Moves Back to CB"
+          ]
+        },
+        {
+          "name": "Pressing Defensive Midfielder",
+          "traits": [
+            "Moves Up",
+            "Assertive"
+          ]
+        },
+        {
+          "name": "Screening Defensive Midfielder",
+          "traits": [
+            "Holds Position",
+            "Cautious"
+          ]
+        },
+        {
+          "name": "Wide Covering Defensive Midfielder",
+          "traits": [
+            "Covers Flanks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defensive Midfielder",
+      "phase": "inPossession",
+      "position": "DM",
+      "traits": [
+        "Holds Position",
+        "Careful"
+      ],
+      "description": "The Defensive Midfielder's main responsibility is to position themselves in front of the team's defence and help protect them from counter-attacking threats.",
+      "keyAttributes": [
+        "Tackling",
+        "Anticipation",
+        "Positioning",
+        "Teamwork",
+        "Concentration"
+      ],
+      "alternatives": [
+        {
+          "name": "Deep-Lying Playmaker",
+          "traits": [
+            "Holds Position",
+            "Expressive"
+          ]
+        },
+        {
+          "name": "Box-To-Box Midfielder",
+          "traits": [
+            "Moves Up to AMC",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Half Back",
+          "traits": [
+            "Moves Back to CB",
+            "Careful"
+          ]
+        },
+        {
+          "name": "Box-To-Box Playmaker",
+          "traits": [
+            "Moves Up to AMC",
+            "Creative Threat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wing-Back",
+      "phase": "outOfPossession",
+      "position": "WB (L)",
+      "traits": [],
+      "description": "The Wing-Back is expected to defend the wide areas for their team.",
+      "keyAttributes": [
+        "Marking",
+        "Tackling",
+        "Anticipation",
+        "Positioning",
+        "Teamwork",
+        "Acceleration",
+        "Stamina"
+      ],
+      "alternatives": [
+        {
+          "name": "Pressing Wing-Back",
+          "traits": [
+            "Moves Up",
+            "Assertive"
+          ]
+        },
+        {
+          "name": "Holding Wing-Back",
+          "traits": [
+            "Holds Position",
+            "Cautious"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside Winger",
+      "phase": "inPossession",
+      "position": "AM (R)",
+      "traits": [
+        "Moves Inside",
+        "Creative Threat"
+      ],
+      "description": "Frequently aiming to drift inside into the half-spaces as their team attacks, the Inside Winger looks to receive the ball in more central areas of the pitch, while also creating space out wide for overlapping teammates. The role is usually combined with an attacking full-back or wing-back that looks to hug the sideline so that both players have their own space to operate in.",
+      "keyAttributes": [
+        "Dribbling",
+        "First Touch",
+        "Technique",
+        "Teamwork",
+        "Acceleration",
+        "Agility",
+        "Composure"
+      ],
+      "alternatives": [
+        {
+          "name": "Winger",
+          "traits": [
+            "Stays Wide",
+            "Creative Threat"
+          ]
+        },
+        {
+          "name": "Inside Forward",
+          "traits": [
+            "Moves Inside",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Playmaking Winger",
+          "traits": [
+            "Moves Inside",
+            "Expressive"
+          ]
+        },
+        {
+          "name": "Wide Forward",
+          "traits": [
+            "Stays Wide",
+            "Goal Threat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Attacking Midfielder",
+      "phase": "outOfPossession",
+      "position": "AM (C)",
+      "traits": [],
+      "description": "The Attacking Midfielder looks to defend central areas of the pitch, often being tasked with preventing access to the opposition's midfield pivots.",
+      "keyAttributes": [
+        "Anticipation",
+        "Decisions",
+        "Work Rate"
+      ],
+      "alternatives": [
+        {
+          "name": "Tracking Attacking Midfielder",
+          "traits": [
+            "Tracks Back",
+            "Supports Defence"
+          ]
+        },
+        {
+          "name": "Central Outlet Attacking Midfielder",
+          "traits": [
+            "Stays High",
+            "Counter-Attacks"
+          ]
+        },
+        {
+          "name": "Splitting Outlet Attacking Midfielder",
+          "traits": [
+            "Stays High",
+            "Counter-Attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside Forward",
+      "phase": "inPossession",
+      "position": "AM (L)",
+      "traits": [
+        "Moves Inside",
+        "Goal Threat"
+      ],
+      "description": "The Inside Forward is a wide role that aims to frequently drift inside into the half-spaces as their team attacks to help open up space for overlapping full-backs, as well as being in position to receive the ball in more central areas of the pitch.",
+      "keyAttributes": [
+        "Dribbling",
+        "Off The Ball",
+        "Anticipation",
+        "First Touch",
+        "Technique",
+        "Acceleration",
+        "Agility",
+        "Composure"
+      ],
+      "alternatives": [
+        {
+          "name": "Winger",
+          "traits": [
+            "Stays Wide",
+            "Creative Threat"
+          ]
+        },
+        {
+          "name": "Playmaking Winger",
+          "traits": [
+            "Moves Inside",
+            "Expressive"
+          ]
+        },
+        {
+          "name": "Wide Forward",
+          "traits": [
+            "Stays Wide",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Inside Winger",
+          "traits": [
+            "Moves Inside",
+            "Creative Threat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Splitting Outlet Attacking Midfielder",
+      "phase": "outOfPossession",
+      "position": "AM (C)",
+      "traits": [
+        "Stays High",
+        "Counter-Attacks"
+      ],
+      "description": "As a Splitting Outlet, the Attacking Midfielder is asked to avoid tracking back to help out the defenders behind them as much, instead looking to hold a higher position more in order to be in a dangerous position for a counter-attack when the ball turns over.",
+      "keyAttributes": [
+        "Off The Ball",
+        "Anticipation",
+        "Decisions",
+        "Teamwork",
+        "Pace",
+        "Concentration"
+      ],
+      "alternatives": [
+        {
+          "name": "Attacking Midfielder",
+          "traits": []
+        },
+        {
+          "name": "Tracking Attacking Midfielder",
+          "traits": [
+            "Tracks Back",
+            "Supports Defence"
+          ]
+        },
+        {
+          "name": "Central Outlet Attacking Midfielder",
+          "traits": [
+            "Stays High",
+            "Counter-Attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deep-Lying Forward",
+      "phase": "inPossession",
+      "position": "ST (C)",
+      "traits": [
+        "Drops Off Into Space",
+        "Links Play"
+      ],
+      "description": "With the main function of the Deep-Lying Forward being to link the attack to the midfield, they seek to drop between the lines to receive passes from deep before supplying linking passes of their own to teammates in a number of ways: moving the ball back to midfield support, spreading it wide to the flanks, or, if they have time to turn, playing in their strike partner.",
+      "keyAttributes": [
+        "Finishing",
+        "Off The Ball",
+        "First Touch",
+        "Technique",
+        "Strength",
+        "Composure"
+      ],
+      "alternatives": [
+        {
+          "name": "Centre Forward",
+          "traits": [
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Target Forward",
+          "traits": [
+            "Plays on Last Line",
+            "Links Play"
+          ]
+        },
+        {
+          "name": "Poacher",
+          "traits": [
+            "Plays on Last Line",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "Channel Forward",
+          "traits": [
+            "Runs Into Channels",
+            "Goal Threat"
+          ]
+        },
+        {
+          "name": "False Nine",
+          "traits": [
+            "Moves Back to AMC",
+            "Links Play"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Centre Forward",
+      "phase": "outOfPossession",
+      "position": "ST (C)",
+      "traits": [],
+      "description": "The Centre Forward sets the tone for their team's defensive strategy, often starting the press, or screening passes through the middle of the pitch.",
+      "keyAttributes": [
+        "Anticipation",
+        "Decisions",
+        "Work Rate"
+      ],
+      "alternatives": [
+        {
+          "name": "Tracking Centre Forward",
+          "traits": [
+            "Tracks Back",
+            "Supports Defence"
+          ]
+        },
+        {
+          "name": "Central Outlet Centre Forward",
+          "traits": [
+            "Stays High",
+            "Counter-Attacks"
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "snapshots": 25
+}

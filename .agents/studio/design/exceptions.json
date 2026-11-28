@@ -1,0 +1,4 @@
+[
+  { "rule": "cramped-padding", "match": "pitch", "why": "The magnets sit on the board by design; the shots show every name strip clear of the frame." },
+  { "rule": "cramped-padding", "match": "border-left", "why": "The money figures have 16px of padding after their dividing rule; the shots show the gap." }
+]

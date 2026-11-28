@@ -1,0 +1,129 @@
+{
+  "exportedAt": "2026-11-18T09:39:17",
+  "name": "Cautious 5-2-3 DM Wide - Direct Counter-Attack",
+  "settings": {
+    "Style": "Direct Counter-Attack",
+    "Mentality": "Cautious"
+  },
+  "slots": [
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    },
+    {
+      "slot": "",
+      "inPossessionRole": null,
+      "outOfPossessionRole": null,
+      "player": null
+    }
+  ],
+  "instructions": [
+    {
+      "phase": "Overview",
+      "instruction": "Line of Engagement",
+      "value": "Low Block"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Line",
+      "value": "Lower"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Line Behaviour",
+      "value": "Drop Off More"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Trigger Press",
+      "value": "More Often"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Defensive Transition",
+      "value": "Standard"
+    },
+    {
+      "phase": "Overview",
+      "instruction": "Tackling",
+      "value": "Get Stuck In"
+    },
+    {
+      "phase": "High Press",
+      "instruction": "Short Goalkeeper Distribution",
+      "value": "No"
+    },
+    {
+      "phase": "High Press",
+      "instruction": "Pressing Trap",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Mid Block",
+      "instruction": "Pressing Trap",
+      "value": "Balanced"
+    },
+    {
+      "phase": "Low Block",
+      "instruction": "Cross Engagement",
+      "value": "Balanced"
+    }
+  ],
+  "rolePicker": null
+}

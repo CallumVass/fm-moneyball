@@ -1,0 +1,30 @@
+{
+  "see-where-the-squad-is-weak": {
+    "at": "2026-11-18T10:50:56.638Z",
+    "commit": null,
+    "evidence": ".agents/studio/evidence/see-where-the-squad-is-weak",
+    "recordings": 1,
+    "note": "Home at 1440 on the 18 Nov fixture: 11 magnets, rings on the 5 slots under 50 or empty, budgets and balance, the three lists; With/Without the ball; minimum minutes 450 re-scores (unscored slots unringed); then a newer finance export written into the folder with the page open: header became £40K, £1.5K a week, £310.5K and Last export 18 Nov, 10:15 with no reload."
+  },
+  "find-an-upgrade-for-a-slot": {
+    "at": "2026-11-18T10:50:56.678Z",
+    "commit": null,
+    "evidence": ".agents/studio/evidence/find-an-upgrade-for-a-slot",
+    "recordings": 1,
+    "note": "Home's DML gap row opened #slot-DML: roles and weighted stats; squad and targets ranked together with the line at Jack Spong 48; budget marks; Not scored 13 of 45 minutes; untick Hide out of reach shows 4 red Out of reach; Charlie Rowan and (by keyboard) Prince Mancinelli fill Compare in place; name opens Player; Slots returns to DML; WBR nobody state; Targets 14 upgrades, DML chip."
+  },
+  "decide-who-to-sell": {
+    "at": "2026-11-18T11:15:46.840Z",
+    "commit": null,
+    "evidence": ".agents/studio/evidence/decide-who-to-sell",
+    "recordings": 1,
+    "note": "Driven again after the typed budgets were removed: cases, reasons, what-if ticks, a player opened"
+  },
+  "review-my-transfers": {
+    "at": "2026-11-18T11:32:57.912Z",
+    "commit": null,
+    "evidence": ".agents/studio/evidence/review-my-transfers",
+    "recordings": 1,
+    "note": "Totals, ten in and four out, undisclosed fee, a second export not doubling, a signing opened"
+  }
+}

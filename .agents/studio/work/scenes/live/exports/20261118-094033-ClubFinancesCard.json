@@ -1,0 +1,133 @@
+{
+  "screen": "ClubFinancesCard",
+  "exportedAt": "2026-11-18T09:40:33",
+  "itemCount": 17,
+  "rowCount": 17,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "item",
+      "Label": "Breakdown",
+      "Hint": ""
+    },
+    {
+      "Id": "total",
+      "Label": "Total",
+      "Hint": ""
+    },
+    {
+      "Id": "totalpercentage",
+      "Label": "Total Percentage",
+      "Hint": ""
+    },
+    {
+      "Id": "lastmonth",
+      "Label": "Last Month",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "Gate Receipts",
+      "\u00A35,613",
+      "33%",
+      "30%"
+    ],
+    [
+      "Season Tickets",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "TV Revenue",
+      "\u00A3144",
+      "0%",
+      "0%"
+    ],
+    [
+      "Merchandising",
+      "\u00A3404",
+      "2%",
+      "2%"
+    ],
+    [
+      "Players Sold",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Prize Money",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Investments",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Interest",
+      "\u00A359",
+      "0%",
+      "0%"
+    ],
+    [
+      "Sponsorship",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Match Day Income",
+      "\u00A39,608",
+      "57%",
+      "55%"
+    ],
+    [
+      "Grants",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Fund Raising",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Affiliate Club",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Other",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Corporate Facilities Income",
+      "\u00A3985",
+      "5%",
+      "5%"
+    ],
+    [
+      "Solidarity Payments",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Loan Income",
+      "\u00A30",
+      "0%",
+      "0%"
+    ]
+  ]
+}

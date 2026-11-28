@@ -1,0 +1,157 @@
+{
+  "screen": "ClubFinancesCard",
+  "exportedAt": "2026-11-18T09:40:34",
+  "itemCount": 21,
+  "rowCount": 21,
+  "stopReason": "all rows collected",
+  "columns": [
+    {
+      "Id": "item",
+      "Label": "Item",
+      "Hint": ""
+    },
+    {
+      "Id": "total",
+      "Label": "Total",
+      "Hint": ""
+    },
+    {
+      "Id": "totalpercentage",
+      "Label": "Total Percentage",
+      "Hint": ""
+    },
+    {
+      "Id": "lastmonth",
+      "Label": "Last Month",
+      "Hint": ""
+    }
+  ],
+  "rows": [
+    [
+      "Player Wages",
+      "\u00A311,100",
+      "39%",
+      "19%"
+    ],
+    [
+      "Bonuses",
+      "\u00A33,067",
+      "11%",
+      "0%"
+    ],
+    [
+      "Loyalty Bonuses",
+      "\u00A3273",
+      "0%",
+      "0%"
+    ],
+    [
+      "Staff Wages",
+      "\u00A33,318",
+      "11%",
+      "6%"
+    ],
+    [
+      "Non-Football Costs",
+      "\u00A31,848",
+      "6%",
+      "3%"
+    ],
+    [
+      "Director Emoluments",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Transfer Expenditure",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Agent and Intermediary Fees",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Match Day Expenses",
+      "\u00A31,818",
+      "6%",
+      "6%"
+    ],
+    [
+      "Ground Maintenance",
+      "\u00A3292",
+      "1%",
+      "0%"
+    ],
+    [
+      "League Fines",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Youth Setup",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Scouting Costs",
+      "\u00A31,628",
+      "5%",
+      "0%"
+    ],
+    [
+      "Dividends",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Loan Repayments and Interest",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Tax",
+      "\u00A31,201",
+      "4%",
+      "0%"
+    ],
+    [
+      "Affiliate Club",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Travel Costs",
+      "\u00A3304",
+      "1%",
+      "1%"
+    ],
+    [
+      "Insurance",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Loan Fees",
+      "\u00A30",
+      "0%",
+      "0%"
+    ],
+    [
+      "Other",
+      "\u00A32,970",
+      "10%",
+      "0%"
+    ]
+  ]
+}
