@@ -10,14 +10,14 @@ venv/
 # Generated from your own save. The fixture data used by the tests is under fixtures/.
 /data/
 
-# Studio working files: the approved design and journeys are kept, scratch is not.
-.agents/studio/evidence/
-.agents/studio/work/built/
-.agents/studio/work/research/
-.agents/studio/work/verify/
-.agents/studio/design/directions/
-.agents/studio/**/*.webm
-.agents/studio/**/*.mp4
+# Verification scratch: the approved design and journeys are kept, scratch is not.
+tools/verify/evidence/
+tools/verify/work/built/
+tools/verify/work/research/
+tools/verify/work/verify/
+docs/design/directions/
+tools/verify/**/*.webm
+tools/verify/**/*.mp4
 
 # OS and editor
 .DS_Store

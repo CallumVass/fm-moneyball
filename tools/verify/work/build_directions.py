@@ -1,7 +1,7 @@
 """Draws the three directions (home and a slot's depth chart) from the app's live data.
 
-Run from the project folder:  python3 .agents/studio/work/build_directions.py
-Each output file is self-contained HTML in .agents/studio/design/directions/.
+Run from the project folder:  python3 tools/verify/work/build_directions.py
+Each output file is self-contained HTML in docs/design/directions/.
 """
 import html
 import json

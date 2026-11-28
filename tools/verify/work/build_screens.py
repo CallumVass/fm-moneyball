@@ -1,7 +1,7 @@
 """Draws every screen of the approved look (Tactics board) from the app's live data.
 
-Run from the project folder:  python3 .agents/studio/work/build_screens.py
-Each output file is self-contained HTML in .agents/studio/design/screens/.
+Run from the project folder:  python3 tools/verify/work/build_screens.py
+Each output file is self-contained HTML in docs/design/screens/.
 """
 import sys
 from pathlib import Path

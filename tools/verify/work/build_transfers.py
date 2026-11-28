@@ -104,4 +104,4 @@ def page():
 
 
 if __name__ == "__main__":
-    (ROOT / ".agents/studio/design/screens/transfers.html").write_text(page(), encoding="utf-8")
+    (ROOT / "docs/design/screens/transfers.html").write_text(page(), encoding="utf-8")

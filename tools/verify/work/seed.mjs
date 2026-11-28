@@ -2,9 +2,9 @@
 // Builds the scenes the shots and drives run against, fresh each time, from the fixture in fixtures/base
 // (a copy of the game's export run of 18 Nov 2026, 09:39 to 09:40, and the profiles drafted for it).
 //
-//   node .agents/studio/work/seed.mjs [scene ...]        default: every scene
+//   node tools/verify/work/seed.mjs [scene ...]        default: every scene
 //
-// Each scene is .agents/studio/work/scenes/<scene>/{exports,data}, served with
+// Each scene is tools/verify/work/scenes/<scene>/{exports,data}, served with
 //   python3 -m analysis --exports <scene>/exports --data <scene>/data serve --port <port> --min-minutes 45
 //
 //   base     the mockups' data. WBR has nobody in the squad who can play it (slot--nobody).

@@ -24,7 +24,7 @@ type his own budgets, which the page keeps.
 Preconditions: the `base` scene.
 
 - **Drive.** Run `node .claude/skills/verify/scripts/control.mjs drive decide-who-to-sell`. Exit 0 and
-  "Result: passed" in `.agents/studio/evidence/decide-who-to-sell/transcript.md`.
+  "Result: passed" in `tools/verify/evidence/decide-who-to-sell/transcript.md`.
 - **What-if.** Tick "What if you sold Mat Mackenzie" and "What if you sold George Alexander"; the first `aside
   .sheet` reads as above.
 

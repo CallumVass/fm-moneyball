@@ -26,7 +26,7 @@ pane he fills by picking a row. A name opens that player. Targets lists every sc
 Preconditions: the `base` scene.
 
 - **Drive.** Run `node .claude/skills/verify/scripts/control.mjs drive find-an-upgrade-for-a-slot`. Exit 0 and
-  "Result: passed" in `.agents/studio/evidence/find-an-upgrade-for-a-slot/transcript.md`.
+  "Result: passed" in `tools/verify/evidence/find-an-upgrade-for-a-slot/transcript.md`.
 - **Depth chart.** On `#slot-DML`: Junior Gyamfi 77 +28, Charlie Rowan 62 +14, … Jack Spong 48 (Squad); the lede
   ends "The line marks your best, 48."
 - **Compare.** Clicking Charlie Rowan's row (not his name) puts "Charlie Rowan" beside "Jack Spong" and leaves the

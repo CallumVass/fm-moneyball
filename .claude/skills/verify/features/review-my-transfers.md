@@ -1,6 +1,6 @@
 # Review my transfers
 
-Journey: `.agents/studio/journeys/review-my-transfers.md`. Screen: `#transfers`.
+Journey: `docs/journeys/review-my-transfers.md`. Screen: `#transfers`.
 
 ## What it does
 
@@ -21,7 +21,7 @@ Journey: `.agents/studio/journeys/review-my-transfers.md`. Screen: `#transfers`.
 Preconditions: the `live` scene (the drive copies the history export to a newer batch, as a second F10 would).
 
 - **Drive.** Run `node .claude/skills/verify/scripts/control.mjs drive review-my-transfers`. Exit 0 and
-  "Result: passed" in `.agents/studio/evidence/review-my-transfers/transcript.md`.
+  "Result: passed" in `tools/verify/evidence/review-my-transfers/transcript.md`.
 
 ## Gotchas
 

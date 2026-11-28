@@ -134,7 +134,8 @@ The tests use the recorded game exports in `fixtures/base`, so they need no game
 | `analysis/` | The scoring, dataset and local web server, plus the page's CSS and JavaScript. |
 | `data/` | Profiles and generated reports for your save (not in git). |
 | `fixtures/` | Recorded FM exports used by the tests. |
-| `.agents/studio/` | The approved design, journeys and verification material. |
+| `docs/` | The approved design (`design/`), the journeys (`journeys/`) and the decisions (`decisions/`). |
+| `tools/verify/` | Seeded scenes for the verify skill's drives. |
 
 ## Limitations
 

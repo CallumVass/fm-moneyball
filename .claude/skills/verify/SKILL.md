@@ -22,12 +22,12 @@ Run everything from the project folder (the folder with this README).
 node .claude/skills/verify/scripts/control.mjs launch base      # prints {"scene","pid","url"}
 ```
 
-`launch` rebuilds the scene from `fixtures/base` with `.agents/studio/work/seed.mjs`, starts
+`launch` rebuilds the scene from `fixtures/base` with `tools/verify/work/seed.mjs`, starts
 `python3 -m analysis --exports <scene>/exports --data <scene>/data serve --port <free port> --min-minutes 45`
 in its own process group, and returns once `/data.json?min=45` answers with the scored data (or, for `empty`, the
 nothing-collected state). Ready means that answer, not just an open port.
 
-Scenes (in `.agents/studio/work/scenes/<scene>/`):
+Scenes (in `tools/verify/work/scenes/<scene>/`):
 
 | Scene | What it holds | Shows |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ last export time). Run it first whenever anything looks off.
 
 ## Drive
 
-Each journey has a drive script in `drives/<journey>.mjs`, named as its file in `.agents/studio/journeys/`, and a
+Each journey has a drive script in `drives/<journey>.mjs`, named as its file in `docs/journeys/`, and a
 feature file in `features/<journey>.md` saying what it proves. To drive one start to done:
 
 ```sh
@@ -87,7 +87,7 @@ A new export from the game is imitated by writing a newer, valid export file int
 
 ## Evidence
 
-Each drive writes `.agents/studio/evidence/<journey>/`: `transcript.md` (every step, what was seen, each check as ok
+Each drive writes `tools/verify/evidence/<journey>/`: `transcript.md` (every step, what was seen, each check as ok
 or FAILED, and the result), numbered screenshots, `recording.webm` (the whole drive), and `failure.png` when it
 failed. Proof standards: go through the page as the manager does (clicks, ticks, typing; never by setting state in
 the page), capture the action and the state after it, and check side effects where there is one (a live update is checked to have happened without a reload).
@@ -99,11 +99,6 @@ node .claude/skills/verify/scripts/control.mjs stop            # every scene thi
 node .claude/skills/verify/scripts/control.mjs stop base       # one
 ```
 
-`stop` kills only the process groups `launch` recorded in `.agents/studio/work/verify/`, never by name (`pkill -f`
-and `killall` would also kill the shell running them here). It leaves `.agents/studio/evidence/` alone. `drive`
+`stop` kills only the process groups `launch` recorded in `tools/verify/work/verify/`, never by name (`pkill -f`
+and `killall` would also kill the shell running them here). It leaves `tools/verify/evidence/` alone. `drive`
 stops its own server.
-
-## Shots of the screens against the mockups
-
-Not part of a drive, but the same scenes: `node <studio>/skills/build/scripts/shoot-app.mjs
-.agents/studio/work/shots.mjs [screen ...]` shoots each approved screen and state at 1440, 1024 and 390.

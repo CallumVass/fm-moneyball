@@ -1,7 +1,7 @@
 # Moneyball verification map
 
 The maintained source for proving the page does what its journeys say. One file per journey, named as its file in
-`.agents/studio/journeys/`, each with a drive script of the same name in `../drives/`.
+`docs/journeys/`, each with a drive script of the same name in `../drives/`.
 
 ## Baseline preconditions
 

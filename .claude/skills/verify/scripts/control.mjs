@@ -6,9 +6,9 @@
 //   node .claude/skills/verify/scripts/control.mjs drive <journey>   launch its scene, drive it in Chromium, keep evidence
 //   node .claude/skills/verify/scripts/control.mjs stop [scene]      stop what launch started (every scene if none named)
 //
-// Scenes come from .agents/studio/work/seed.mjs (base, empty, changed, live). Instances are recorded in
-// .agents/studio/work/verify/<scene>.json; only those process ids are ever stopped. Evidence goes to
-// .agents/studio/evidence/<journey>/ and is never removed by stop.
+// Scenes come from tools/verify/work/seed.mjs (base, empty, changed, live). Instances are recorded in
+// tools/verify/work/verify/<scene>.json; only those process ids are ever stopped. Evidence goes to
+// tools/verify/evidence/<journey>/ and is never removed by stop.
 
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
@@ -20,8 +20,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "../../../..");
-const runs = join(root, ".agents/studio/work/verify");
-const { seed, serveCommand, scenesDir } = await import(pathToFileURL(join(root, ".agents/studio/work/seed.mjs")).href);
+const runs = join(root, "tools/verify/work/verify");
+const { seed, serveCommand, scenesDir } = await import(pathToFileURL(join(root, "tools/verify/work/seed.mjs")).href);
 
 const freePort = () =>
   new Promise((done) => {
@@ -111,7 +111,7 @@ export async function drive(journey) {
   const script = join(here, "../drives", `${journey}.mjs`);
   if (!existsSync(script)) throw new Error(`No drive for ${journey}. Drives: ${readdirSync(join(here, "../drives")).join(", ")}`);
   const steps = await import(pathToFileURL(script).href);
-  const evidence = join(root, ".agents/studio/evidence", journey);
+  const evidence = join(root, "tools/verify/evidence", journey);
   rmSync(evidence, { recursive: true, force: true });
   mkdirSync(evidence, { recursive: true });
   const lines = [`# ${journey}`, "", `Driven ${new Date().toISOString()} against the "${steps.scene}" scene, in Chromium at ${steps.width ?? 1440} wide.`, ""];

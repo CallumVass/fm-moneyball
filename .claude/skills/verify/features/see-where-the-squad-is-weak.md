@@ -24,7 +24,7 @@ the game exports again, the open page shows the new numbers without a reload.
 Preconditions: the `live` scene (base data; the drive writes into its exports folder).
 
 - **Drive.** Run `node .claude/skills/verify/scripts/control.mjs drive see-where-the-squad-is-weak`. Exit 0 and
-  "Result: passed" in `.agents/studio/evidence/see-where-the-squad-is-weak/transcript.md`.
+  "Result: passed" in `tools/verify/evidence/see-where-the-squad-is-weak/transcript.md`.
 - **Board.** `.pitch a.mk` count is 11; aria-labels like "DM, Defensive Midfielder: Jack Spong, fit 48".
 - **Rings.** Ringed figures are 45, 46, ?, 48, 44 (GK, DC, WBR, DML, ST).
 - **Live.** The drive writes `exports/20261118-101504-GameVersion-Text.json` with "£40K / £1.5K p/w"; the header
