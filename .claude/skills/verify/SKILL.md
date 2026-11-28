@@ -14,7 +14,7 @@ the game; the game's mod writes JSON exports into a folder, and the open page re
 one. There is no sign-in and no database: the state is the export folder and `profiles.json` in a data
 folder.
 
-Run everything from the project folder, `/home/callu/dev/fm-moneyball`.
+Run everything from the project folder (the folder with this README).
 
 ## Launch
 
